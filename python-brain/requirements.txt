@@ -1,0 +1,8 @@
+confluent-kafka
+pandas
+numpy
+scikit-learn
+statsmodels
+requests
+websockets
+python-dotenv
